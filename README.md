@@ -1,6 +1,10 @@
 # An Invariant Drift-Shell Mapping of Jupiter's Inner Magnetosphere
 
-The data and Python scripts here reproduce the figures and numerical checks in the paper. Both sets of scripts were tested with Python 3.13.
+## [Drift-shell atlas](atlas/)
+
+The [atlas](atlas/atlas.csv) covers 800 reference conditions from 1.1 to 9.0 Jupiter radii. The [detailed tables](atlas/) give the selected branches, alternative roots and solver records at each longitude. The [paper survey](atlas/paper_survey.csv) preserves the values used in the paper.
+
+Run `python3 atlas/check.py` to check the table counts and root assignments. The figure and benchmark scripts below were tested with Python 3.13.
 
 ## [Figures](plots/)
 
