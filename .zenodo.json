@@ -1,0 +1,22 @@
+{
+  "title": "An Invariant Drift-Shell Mapping of Jupiter's Inner Magnetosphere",
+  "creators": [
+    {
+      "name": "Yoffe, Gideon",
+      "orcid": "0000-0002-1451-6492",
+      "affiliation": "Weizmann Institute of Science, California Institute of Technology, SETI Institute"
+    }
+  ],
+  "description": "<p>The atlas maps drift shells at fixed values of the first two adiabatic invariants in Jupiter’s combined internal and magnetodisc fields.</p>\n<p>The survey covers 800 combinations of equatorial crossing radius (1.1–9.0 Jupiter radii) and pitch angle (5°–89°). The tables retain the selected branches, alternative roots and failed searches. The paper’s survey table is included separately.</p>\n<p>The plotting scripts reproduce the figures from archived data. The benchmark scripts compare 18 numerical tables with reference values. An optional 19th check repeats the CON2020 field-line integrations. Each directory includes instructions for reproducing the results.</p>\n<p>The data are licensed under CC BY 4.0 and the original code under the MIT License. The bundled fonts retain their own license.</p>",
+  "upload_type": "dataset",
+  "keywords": [
+    "Jupiter",
+    "magnetosphere",
+    "drift shells",
+    "radiation belts",
+    "adiabatic invariants"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng"
+}

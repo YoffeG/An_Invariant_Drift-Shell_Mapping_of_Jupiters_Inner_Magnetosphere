@@ -1,5 +1,7 @@
 # An Invariant Drift-Shell Mapping of Jupiter's Inner Magnetosphere
 
+The atlas maps drift shells at fixed values of the first two adiabatic invariants in Jupiter’s combined internal and magnetodisc fields. The repository contains the survey tables, plotting scripts and numerical benchmarks for the paper.
+
 ## [Drift-shell atlas](atlas/)
 
 The [atlas](atlas/atlas.csv) covers 800 reference conditions from 1.1 to 9.0 Jupiter radii. The [detailed tables](atlas/) give the selected branches, alternative roots and solver records at each longitude. The [paper survey](atlas/paper_survey.csv) preserves the values used in the paper.
@@ -31,3 +33,7 @@ python run_all.py
 ```
 
 To repeat the CON2020 field-line integrations and check the 19th table, run `python run_all.py --direct`.
+
+## Reuse
+
+The data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original code is distributed under the [MIT License](LICENSE-CODE). The [Nimbus Mono PS fonts](plots/assets/fonts/LICENSE) retain their own terms.
