@@ -34,6 +34,10 @@ python run_all.py
 
 To repeat the CON2020 field-line integrations and check the 19th table, run `python run_all.py --direct`.
 
+## Citation
+
+Yoffe, G. (2026). *An Invariant Drift-Shell Mapping of Jupiter's Inner Magnetosphere* (v1.0.0) [Dataset]. Zenodo. [10.5281/zenodo.25736117](https://doi.org/10.5281/zenodo.25736117) · [BibTeX](citation.bib)
+
 ## Reuse
 
 The data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original code is distributed under the [MIT License](LICENSE-CODE). The [Nimbus Mono PS fonts](plots/assets/fonts/LICENSE) retain their own terms.
